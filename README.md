@@ -1,33 +1,61 @@
 <div align="center">
 
-# Hola, soy Maxi Bustos
+# Hi, I'm Maxi Bustos
 
-**Software engineer y cofundador de [Tándem Digital](https://tandemdigital.net)**<br>
-Entendiendo los problemas y buscando las mejores soluciones desde 1998.
+**Software engineer and co-founder of [Tándem Digital](https://tandemdigital.net)**<br>
+Understanding problems and looking for the best solutions since 1998.
 
-<img src="assets/typing-cat.gif" width="220" alt="Gato tipeando rapidísimo en una laptop">
+<img src="assets/typing-cat.gif" width="220" alt="Cat typing very fast on a laptop">
 
-<sub>yo cuando el cliente dice "es un cambio chiquito"</sub>
+<sub>me when the client says "it's just a small change"</sub>
 
 </div>
 
 ---
 
-### Qué hago
+### What I do
 
-En Tándem Digital construimos software para el sector salud: obras sociales, colegios profesionales, clínicas y farmacias. Gestión de afiliados y profesionales, autorizaciones, facturación y validación de recetas.
+At Tándem Digital we build software for the healthcare sector in Argentina: health insurers, professional associations, clinics and pharmacies. Member and provider management, authorizations, billing and prescription validation.
 
-Me muevo entre las dos puntas: escribo el código y también levanto, cierro y mantengo los servidores donde corre.
+I work on both ends: I write the code, and I also set up, lock down and maintain the servers it runs on.
 
-### Con qué trabajo
+### What I work with
 
-**Desarrollo:** JavaScript · TypeScript · Vue.js · Node.js · SQL Server
+**Development:** JavaScript · TypeScript · Vue.js · Node.js · SQL Server
 
-**Infraestructura:** Linux · Docker · Traefik · Tailscale · CI/CD con GitHub Actions · AWS · Mailcow
+**Infrastructure:** Linux · Docker · Traefik · Tailscale · CI/CD with GitHub Actions · AWS · Mailcow
 
-**Operación:** hardening de servidores, backups con restores probados, logs centralizados y monitoreo
+**Operations:** server hardening, backups with tested restores, centralized logging and monitoring
 
-### En qué anduve últimamente
+### What I've been up to
+
+- Prescription validation system for a pharmacy network, in production.
+- Management platform for health insurers: members, providers and authorizations.
+- Shared Traefik reverse proxy for all our services.
+- Moving servers into a private Tailscale network: key-only SSH and nothing exposed that doesn't need to be.
+
+These are client projects, so the code is private. If any of them sounds interesting, reach out and I'll tell you more.
+
+### Away from the keyboard
+
+Lifelong Linux user, River Plate fan and always learning something new.
+
+Why "emebustoss"? It's "M" (*eme* in Spanish) Bustos.
+
+### Contact
+
+[LinkedIn](https://linkedin.com/in/emebustos) · [tandemdigital.net](https://tandemdigital.net)
+
+<details>
+<summary><b>Español</b></summary>
+
+<br>
+
+**Hola, soy Maxi Bustos**, software engineer y cofundador de [Tándem Digital](https://tandemdigital.net). Entendiendo los problemas y buscando las mejores soluciones desde 1998.
+
+En Tándem Digital construimos software para el sector salud: obras sociales, colegios profesionales, clínicas y farmacias. Gestión de afiliados y profesionales, autorizaciones, facturación y validación de recetas. Me muevo entre las dos puntas: escribo el código y también levanto, cierro y mantengo los servidores donde corre.
+
+**En qué anduve últimamente:**
 
 - Sistema de validación de recetas para una red de farmacias, en producción.
 - Plataforma de gestión para obras sociales: afiliados, prestadores y autorizaciones.
@@ -36,19 +64,6 @@ Me muevo entre las dos puntas: escribo el código y también levanto, cierro y m
 
 Son proyectos de clientes, así que el código es privado. Si te interesa alguno, escribime y te cuento.
 
-### Fuera del teclado
-
-Linux de toda la vida, hincha de River y siempre aprendiendo algo nuevo.
-
-¿Por qué "emebustoss"? Es "M" (eme) Bustos.
-
-### Contacto
-
-[LinkedIn](https://linkedin.com/in/emebustos) · [tandemdigital.net](https://tandemdigital.net)
-
-<details>
-<summary><b>English</b></summary>
-
-I'm a software engineer and co-founder of [Tándem Digital](https://tandemdigital.net). We build software for the healthcare sector in Argentina: health insurers, professional associations, clinics and pharmacies. I work across the whole stack, from Vue and Node to the Linux servers, Docker, Traefik and Tailscale networks they run on. Most of my work is client code, so it lives in private repositories. Feel free to reach out on [LinkedIn](https://linkedin.com/in/emebustos).
+Linux de toda la vida, hincha de River y siempre aprendiendo algo nuevo. ¿Por qué "emebustoss"? Es "M" (eme) Bustos.
 
 </details>
