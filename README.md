@@ -31,7 +31,6 @@ Me muevo entre las dos puntas: escribo el código y también levanto, cierro y m
 
 - Sistema de validación de recetas para una red de farmacias, en producción.
 - Plataforma de gestión para obras sociales: afiliados, prestadores y autorizaciones.
-- Backend de gestión para una clínica.
 - Reverse proxy compartido con Traefik para todos nuestros servicios.
 - Migración de servidores a una red privada con Tailscale: SSH solo con llaves y nada expuesto que no haga falta.
 
