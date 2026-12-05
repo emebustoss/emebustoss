@@ -44,7 +44,7 @@ Why "emebustoss"? It's "M" (*eme* in Spanish) Bustos.
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/emebustos) · [tandemdigital.net](https://tandemdigital.net)
+[emebustos.com](https://emebustos.com) · [LinkedIn](https://linkedin.com/in/emebustos) · [tandemdigital.net](https://tandemdigital.net)
 
 <details>
 <summary><b>Español</b></summary>
