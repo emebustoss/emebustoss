@@ -1,52 +1,55 @@
-# 👋 Hola, soy Maximiliano Bustos (@emebustoss) | Hi, I'm Maximiliano Bustos (@emebustoss)
+<div align="center">
 
-![GIF](https://user-images.githubusercontent.com/74038190/221352995-5ac18bdf-1a19-4f99-bbb6-77559b220470.gif)
+# Hola, soy Maxi Bustos
 
-### Software Engineer & Cofounder at [Tándem Digital](https://tandemdigital.net)
+**Software engineer y cofundador de [Tándem Digital](https://tandemdigital.net)**<br>
+Entendiendo los problemas y buscando las mejores soluciones desde 1998.
 
-> **Entendiendo los problemas y buscando las mejores soluciones desde 1998**  
-> **Understanding problems and seeking the best solutions since 1998**
+<img src="assets/typing-cat.gif" width="220" alt="Gato tipeando rapidísimo en una laptop">
 
----
+<sub>yo cuando el cliente dice "es un cambio chiquito"</sub>
 
-## 🚀 Sobre mí | About Me
-
-- 💻 Apasionado por la tecnología, el desarrollo de software y la innovación.  
-  Passionate about technology, software development, and innovation.
-- 🏢 Cofundador y developer en [Tándem Digital](https://github.com/Tandem-Digital), donde creamos soluciones para el sector Salud, gestionando profesionales y afiliados.  
-  Co-founder and developer at [Tándem Digital](https://github.com/Tandem-Digital), building software solutions for the healthcare sector, managing professionals and affiliates.
-- 🐧 Amante y usuario avanzado de Linux.  
-  Advanced Linux user and enthusiast.
-- ⚽ Hincha de River Plate y fanático del fútbol.  
-  Football fan, supporter of River Plate.
-- 🌱 Siempre aprendiendo sobre nuevas tecnologías.  
-  Always learning about new technologies.
-
-## 🛠️ Habilidades | Skills
-
-- **Lenguajes y frameworks | Languages & Frameworks:**  
-  JavaScript • TypeScript • Vue.js • Node.js
-- **Bases de datos | Databases:**  
-  SQL Server
-- **DevOps & OS:**  
-  Docker • Linux
-
-## 🌟 Proyectos Destacados | Featured Projects
-
-- [SDF](https://github.com/Tandem-Digital/SDF)
-- [Obra Social](https://github.com/Tandem-Digital/Obra-Social)
-- [Tandem Traefik](https://github.com/Tandem-Digital/Tandem-Traefik)
-- [Clinica Medicart Backend](https://github.com/Tandem-Digital/clinica-medicart-backend)
-- [Landing](https://github.com/emebustoss/landing)
-
-## 📫 Conectemos | Let's Connect
-
-- [LinkedIn](https://linkedin.com/in/emebustos)
-- [Tándem Digital](https://tandemdigital.net)
+</div>
 
 ---
 
-> _¿Por qué “emebustoss”? Es la forma de decir “M” (eme) Bustos._  
-> _Why “emebustoss”? It's how you spell out "M" (eme) Bustos in Spanish._
+### Qué hago
 
-_¡Gracias por visitar mi perfil! | Thanks for visiting my profile!_
+En Tándem Digital construimos software para el sector salud: obras sociales, colegios profesionales, clínicas y farmacias. Gestión de afiliados y profesionales, autorizaciones, facturación y validación de recetas.
+
+Me muevo entre las dos puntas: escribo el código y también levanto, cierro y mantengo los servidores donde corre.
+
+### Con qué trabajo
+
+**Desarrollo:** JavaScript · TypeScript · Vue.js · Node.js · SQL Server
+
+**Infraestructura:** Linux · Docker · Traefik · Tailscale · CI/CD con GitHub Actions · AWS · Mailcow
+
+**Operación:** hardening de servidores, backups con restores probados, logs centralizados y monitoreo
+
+### En qué anduve últimamente
+
+- Sistema de validación de recetas para una red de farmacias, en producción.
+- Plataforma de gestión para obras sociales: afiliados, prestadores y autorizaciones.
+- Backend de gestión para una clínica.
+- Reverse proxy compartido con Traefik para todos nuestros servicios.
+- Migración de servidores a una red privada con Tailscale: SSH solo con llaves y nada expuesto que no haga falta.
+
+Son proyectos de clientes, así que el código es privado. Si te interesa alguno, escribime y te cuento.
+
+### Fuera del teclado
+
+Linux de toda la vida, hincha de River y siempre aprendiendo algo nuevo.
+
+¿Por qué "emebustoss"? Es "M" (eme) Bustos.
+
+### Contacto
+
+[LinkedIn](https://linkedin.com/in/emebustos) · [tandemdigital.net](https://tandemdigital.net)
+
+<details>
+<summary><b>English</b></summary>
+
+I'm a software engineer and co-founder of [Tándem Digital](https://tandemdigital.net). We build software for the healthcare sector in Argentina: health insurers, professional associations, clinics and pharmacies. I work across the whole stack, from Vue and Node to the Linux servers, Docker, Traefik and Tailscale networks they run on. Most of my work is client code, so it lives in private repositories. Feel free to reach out on [LinkedIn](https://linkedin.com/in/emebustos).
+
+</details>
