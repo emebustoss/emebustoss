@@ -36,6 +36,15 @@ I work on both ends: I write the code, and I also set up, lock down and maintain
 
 These are client projects, so the code is private. If any of them sounds interesting, reach out and I'll tell you more.
 
+### Open source
+
+Contributed to [Dozzle](https://github.com/amir20/dozzle), the real-time log viewer for Docker (15k+ ⭐). Both shipped in [v11.6.1](https://github.com/amir20/dozzle/releases/tag/v11.6.1):
+
+- [#5786](https://github.com/amir20/dozzle/pull/5786): log which user ran a container action (start, stop, restart), so there's an audit trail.
+- [#5787](https://github.com/amir20/dozzle/pull/5787): hide hosts where a filtered user has no containers, so each user only sees what's theirs.
+
+We run Dozzle as a central log hub for all our servers. These came out of using it every day.
+
 ### Away from the keyboard
 
 Lifelong Linux user, River Plate fan and always learning something new.
@@ -63,6 +72,8 @@ En Tándem Digital construimos software para el sector salud: obras sociales, co
 - Migración de servidores a una red privada con Tailscale: SSH solo con llaves y nada expuesto que no haga falta.
 
 Son proyectos de clientes, así que el código es privado. Si te interesa alguno, escribime y te cuento.
+
+**Open source:** contribuí a [Dozzle](https://github.com/amir20/dozzle), el visor de logs de Docker en tiempo real. Mis dos PRs salieron en la [v11.6.1](https://github.com/amir20/dozzle/releases/tag/v11.6.1): registrar qué usuario ejecutó cada acción sobre un contenedor ([#5786](https://github.com/amir20/dozzle/pull/5786)) y ocultar los hosts donde un usuario filtrado no tiene contenedores ([#5787](https://github.com/amir20/dozzle/pull/5787)).
 
 Linux de toda la vida, hincha de River y siempre aprendiendo algo nuevo. ¿Por qué "emebustoss"? Es "M" (eme) Bustos.
 
